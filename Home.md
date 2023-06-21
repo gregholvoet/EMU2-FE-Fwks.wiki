@@ -19,7 +19,7 @@ Vous êtes au bon endroit pour :
     - Github Desktop
     - Visual Studio Code
 
-## hors périmètre
+## Hors périmètre
 Passez votre chemin !
 - Technologies
     - PHP
