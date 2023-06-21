@@ -1,4 +1,4 @@
-# [Partie 1: HTML - Structure du contenu](Partie-1:-HTML---Structure-du-contenu)
+# [Partie 1: HTML - Structure du contenu](HTML)
 1. Introduction à HTML et à la structure du contenu
 1. Les bases des balises HTML et leur utilisation
 1. Les éléments en bloc et en ligne
