@@ -451,8 +451,25 @@ L'utilisation des balises `<fieldset>` et `<legend>` aide à structurer et à or
 <input type="url" name="website" placeholder="http://example.com">
 ```
 
-## 6.3. Les différents types de champs de formulaire
-
 # 7. Validation HTML5 et bonnes pratiques
+## 7.2. `placeholder` vs `<label>`
+Oui, il y a une différence entre l'attribut `placeholder` d'un élément de formulaire et la balise `<label>` qui lui est associée.
+
+- L'attribut `placeholder` est utilisé pour fournir un texte d'exemple ou une indication de ce qui est attendu dans le champ de saisie. Il apparaît généralement à l'intérieur du champ lorsque celui-ci est vide. Il est utile pour donner des instructions supplémentaires aux utilisateurs sur le format ou le type de données attendues. Par exemple :
+
+  ```html
+  <input type="text" name="nom" placeholder="Entrez votre nom complet">
+  ```
+
+- La balise `<label>`, quant à elle, est utilisée pour étiqueter un champ de formulaire et fournir une description ou un libellé associé. Elle permet aux utilisateurs de cliquer sur le texte du label pour sélectionner le champ correspondant. L'utilisation d'un label est particulièrement utile pour améliorer l'accessibilité et l'expérience utilisateur. Par exemple :
+
+  ```html
+  <label for="nom">Nom :</label>
+  <input type="text" id="nom" name="nom">
+  ```
+
+  Ici, le texte "Nom :" est l'étiquette associée au champ de saisie. L'attribut `for` de la balise `<label>` fait référence à l'attribut `id` du champ de saisie, établissant ainsi une association entre les deux.
+
+En résumé, l'attribut `placeholder` fournit une indication visuelle et temporaire à l'intérieur du champ de saisie, tandis que la balise `<label>` fournit une description permanente et interactive associée au champ de saisie. Dans un souci d'accessibilité et de convivialité, il est recommandé d'utiliser la balise `<label>` pour étiqueter les champs de formulaire.
 # 8. Utilisation de balises sémantiques pour une meilleure structure
 # 9. L'importance du viewport tag pour les appareils mobiles
