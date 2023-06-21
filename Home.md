@@ -1,4 +1,4 @@
-# Editing EMU2 — Front End & Frameworks, le support de cours
+# EMU2 — Front End & Frameworks, le support de cours
 
 Ch•ère•er•s étudiant•e•s,
 
