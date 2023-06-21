@@ -8,7 +8,7 @@
 1. Validation HTML5 et bonnes pratiques
 1. Utilisation de balises sémantiques pour une meilleure structure
 1. L'importance du viewport tag pour les appareils mobiles
-# Partie 2: CSS - Mise en forme du contenu
+# [Partie 2: CSS - Mise en forme du contenu](CSS)
 1. Introduction aux concepts de base de CSS
 1. Box-model et manipulation des éléments
 1. Les différents types de display et leur impact
